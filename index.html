@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Asima Barman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="spark-field" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="For Asima home">
+      <span class="brand-mark">A</span>
+      <span>For Asima</span>
+    </a>
+    <nav class="tabs" aria-label="Page sections">
+      <button class="tab active" data-tab="home">Home</button>
+      <button class="tab" data-tab="letter">Letter</button>
+      <button class="tab" data-tab="game">Game</button>
+      <button class="tab" data-tab="wishes">Wishes</button>
+      <button class="tab" data-tab="promise">Promise</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel active" id="home" data-panel="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">A small page from Biswajit Das</p>
+          <h1>Asima Barman, this little universe is made for you.</h1>
+          <p class="lead">
+            Not to force a feeling. Just to leave one gentle thought: somewhere,
+            someone notices your smile, respects your heart, and hopes you remember his name kindly.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-btn" data-open-tab="letter">Read the note</button>
+            <button class="ghost-btn" data-open-tab="game">Play a game</button>
+          </div>
+        </div>
+        <div class="glass-orbit" aria-label="Animated love card">
+          <div class="orbit-ring"></div>
+          <div class="name-card">
+            <span>Asima</span>
+            <strong>Barman</strong>
+            <small>Remember this page when the day feels ordinary.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="letter" data-panel="letter">
+      <div class="section-head">
+        <p class="eyebrow">A Note</p>
+        <h2>Words I wanted to say softly</h2>
+      </div>
+      <article class="letter-card">
+        <p>Dear Asima,</p>
+        <p>
+          I made this page because sometimes simple words need a beautiful place to live.
+          You are not my love yet, and I respect that. I only want you to know that I think
+          about you with honesty, patience, and a wish to become someone you can smile about.
+        </p>
+        <p>
+          If this page makes you pause for one second and think, "Biswajit did something sweet,"
+          then it has already done its work.
+        </p>
+        <p class="signature">- Biswajit Das</p>
+      </article>
+    </section>
+
+    <section class="panel" id="game" data-panel="game">
+      <div class="section-head">
+        <p class="eyebrow">Mini Game</p>
+        <h2>Find the matching memories</h2>
+      </div>
+      <div class="game-layout">
+        <div class="game-board" id="gameBoard" aria-label="Memory card game"></div>
+        <aside class="score-panel">
+          <div>
+            <span class="score-label">Moves</span>
+            <strong id="moves">0</strong>
+          </div>
+          <div>
+            <span class="score-label">Matches</span>
+            <strong><span id="matches">0</span>/6</strong>
+          </div>
+          <button class="primary-btn full" id="restartGame">Restart</button>
+          <p id="gameMessage">Tap two cards. Match all pairs to unlock a secret message.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="panel" id="wishes" data-panel="wishes">
+      <div class="section-head">
+        <p class="eyebrow">Little Wishes</p>
+        <h2>Things I hope for you</h2>
+      </div>
+      <div class="wish-grid">
+        <div class="wish-card"><span>01</span><p>May every morning bring you a reason to feel proud of yourself.</p></div>
+        <div class="wish-card"><span>02</span><p>May your smile stay easy, natural, and impossible to forget.</p></div>
+        <div class="wish-card"><span>03</span><p>May you always be surrounded by people who respect your choices.</p></div>
+        <div class="wish-card"><span>04</span><p>May this page become one tiny memory with my name in it.</p></div>
+      </div>
+    </section>
+
+    <section class="panel" id="promise" data-panel="promise">
+      <div class="section-head">
+        <p class="eyebrow">A Promise</p>
+        <h2>No pressure, only respect</h2>
+      </div>
+      <div class="promise-shell">
+        <p>
+          I do not want to rush your heart. I only want to show you that my feelings can be kind,
+          respectful, and patient. If you remember me, let it be because I made you feel valued.
+        </p>
+        <button class="primary-btn" id="revealBtn">Reveal a small message</button>
+        <p class="hidden-message" id="hiddenMessage">
+          Asima, you are special in a way that made Biswajit build a whole page just to make you smile.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Made with patience by Biswajit Das</span>
+    <span>For Asima Barman</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
